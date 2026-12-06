@@ -81,7 +81,28 @@ For learning AI related stuff and playground.
 - [GenAI_Agents](https://github.com/NirDiamant/GenAI_Agents/tree/main) — AI High tutorials
 - [itr-prep-skill](https://github.com/NidheeshJain/itr-prep-skill) — AI skill potential medium
 - [clearwing](https://github.com/Lazarus-ai-OSS/clearwing)
-
+- [openrag](https://github.com/langflow-ai/openrag)
+- [aixisstudio](https://github.com/aixisstudio) — OSS AI
+- [arjan code](https://github.com/ArjanCodes/examples/tree/main/2025/registry) — If else alternative
+- [Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios/) 
+- [Jan](https://github.com/janhq/jan) — OSS ChatGPT alternative
+- [inference-optimisation-skill](https://github.com/sybil-solutions/inference-optimisation-skill) — Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization
+- [Complete-System-Design](https://github.com/Coder-World04/Complete-System-Design) — HLD/LLD
+- [ai-timon](https://github.com/ai-timon/timon) — AI agents
+- [pybot](https://github.com/huggingface/pybot)
+- [openworker](https://github.com/andrewyng/openworker) — openworker.com
+- [autonomous-software-agency](https://github.com/ArjunKheni/autonomous-software-agency)
+- [500-AI-Agents-Projects](https://github.com/ashishpatel26/500-AI-Agents-Projects)
+- [godot-skills](https://github.com/EL4CTEO/godot-skills)
+- [OpenJarvis](https://github.com/open-jarvis/OpenJarvis)
+- [Mosaic-fund-agent](https://github.com/Mosaic-agent/Mosaic-fund-agent) — NSE BSE
+- [self-service interface ](https://github.com/rhysmcneill/deployground)
+- [ai-engineering-hub](https://github.com/patchy631/ai-engineering-hub)
+- [AFFiNE](https://github.com/toeverything/AFFiNE) — notes
+- [learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering)
+- https://github.com/0xCodez
+- [agent-beacon](https://github.com/Asymptote-Labs/agent-beacon)
+- 
 ## Awesome repos
 
 - [awesome-generative-ai-guide](https://github.com/aishwaryanr/awesome-generative-ai-guide)
